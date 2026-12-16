@@ -57,7 +57,7 @@ test('X127: kesimde meşgul kartı aşamayı sırayla yazar, hız saklanır', as
 });
 
 test('X127: Bluey kesiminde Aşama n/m', async ({ page }) => {
-  test.skip(!existsSync(BLUEY), 'Bluey_Color.3mf indirilenlerde yok');
+  test.skip(!existsSync(BLUEY), 'Bluey_Color.3mf e2e/fixtures altında yok');
   test.setTimeout(600_000);
   await page.goto('/');
   await page.locator('input[type=file]').setInputFiles(BLUEY);

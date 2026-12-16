@@ -3,7 +3,7 @@ import { expect, type Page, test } from '@playwright/test';
 
 const FILE = 'e2e/fixtures/Bluey_Color.3mf';
 
-test.skip(!existsSync(FILE), 'Bluey_Color.3mf indirilenlerde yok');
+test.skip(!existsSync(FILE), 'Bluey_Color.3mf e2e/fixtures altında yok');
 
 // biome-ignore lint/suspicious/noExplicitAny: geliştirme kancası
 const state = (page: Page) => page.evaluate(() => (window as any).app.store.get() as any);

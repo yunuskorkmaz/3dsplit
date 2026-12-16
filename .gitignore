@@ -9,3 +9,6 @@ samples/testa-1m.stl
 test-results
 playwright-report
 samples/broken.stl
+
+# Elle kopyalanan test modeli
+e2e/fixtures/Bluey_Color.3mf

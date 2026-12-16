@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 
 const FILE = 'e2e/fixtures/Bluey_Color.3mf';
 
-test.skip(!existsSync(FILE), 'Bluey_Color.3mf indirilenlerde yok');
+test.skip(!existsSync(FILE), 'Bluey_Color.3mf e2e/fixtures altında yok');
 
 test('Bluey boyalı modeli basılabilir parçalara ayır', async ({ page }) => {
   test.setTimeout(3_000_000);
